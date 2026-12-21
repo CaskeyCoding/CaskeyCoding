@@ -10,11 +10,11 @@ These are personal projects, built on my own time. The method is in the reposito
 
 ### [Ballast](https://github.com/CaskeyCoding/ballast)
 
-A self-healing RAG system, a guardrails gateway, and an evaluation gate over one shared core. Ballast retrieves and grades its evidence, generates a cited answer, critiques that answer for groundedness, and declines when the evidence does not support one.
+A self-healing RAG system, a guardrails gateway, and an evaluation gate over one shared core. Ballast retrieves and grades its evidence, generates a cited answer, critiques that answer for groundedness, and declines when the evidence does not support one. Includes pure-stdlib `submodular.py` for budgeted context packing with prefix-cache stability and `epistemic.py` for a provenance semilattice.
 
 ### [Loop Harness](https://github.com/CaskeyCoding/loop-harness)
 
-A versioned backlog schema and loop protocol for dependency-ordered agent work. One item per iteration, verification before merge, and a human gate on anything irreversible, billable, or outward-facing.
+A versioned backlog schema and loop protocol for dependency-ordered agent work. One item per iteration, verification before merge, and a human gate on anything irreversible, billable, or outward-facing. Ships with pure-stdlib verification scripts (`verdict_axioms.py`, `hypercheck.py`, `patch_commute.py`, `causal_bisect.py`).
 
 ### [SpecSelf Starter](https://github.com/CaskeyCoding/specself-starter)
 
@@ -42,9 +42,13 @@ That history shapes the open-source work: deterministic checks before action, ex
 ## Writing
 
 - Case studies and lessons: [caskeycoding.com](https://caskeycoding.com)
+- Interactive verification workbenches: [Point Pins vs. Hyperproperties](https://caskeycoding.com/lab/hyperproperties), [Symptom vs. Actual Cause](https://caskeycoding.com/lab/causal-bisect), and [Trip the Guard](https://caskeycoding.com/lab/trip-the-guard)
 - Career history and selected work: [ericcaskey.com](https://ericcaskey.com)
 
 ## Connect
 
+- GitHub: [@CaskeyCoding](https://github.com/CaskeyCoding)
 - [LinkedIn](https://www.linkedin.com/in/ericrcaskey)
 - [Email](mailto:eric@caskeycoding.com)
+
+If a repository or workbench is useful in your own delivery pipeline, starring it or following on GitHub helps others find it.

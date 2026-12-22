@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/shear-gate-progression-banner.png" alt="Caskey Coding verification progression: written spec, machined gate, check firing, and verified shear gate" width="100%" /></p>
+<p align="center"><img src="assets/shear-gate-progression-banner.png" alt="Caskey Coding delivery loop: written spec, isolated worktree implementation, local pre-push CI, and live ship" width="100%" /></p>
 
 # Eric Caskey
 

@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/shear-gate-progression-banner.png" alt="Caskey Coding verification progression: written spec, machined gate, check firing, and verified shear gate" width="100%" /></p>
+
 # Eric Caskey
 
 **AI reliability engineer and open-source builder.**

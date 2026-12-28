@@ -39,7 +39,7 @@ A local Python CLI and read-only MCP server for explicitly selected SpecSelf Mar
 
 ## Experience behind the work
 
-I am a Senior Software Engineer at Amazon, where I architect a multi-region workflow orchestration platform. Its guardrails have run **500,000 cumulative safety checks** before automated changes run.
+I am a Senior Software Engineer at Amazon, where I architect a multi-region workflow orchestration platform. Its guardrails have run **1,500,000 cumulative safety checks on workflow executions** before automated changes run.
 
 Earlier at Amazon, I built a monitoring lifecycle platform that brought **3 million monitors** under standardized management across 2,750+ application stages. Before that, I spent nine years at Prudential Financial building remote-access, self-service, and cloud reliability systems.
 

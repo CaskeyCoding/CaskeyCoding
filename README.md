@@ -30,10 +30,6 @@ A local-first, plain-Markdown template for principles, goals, projects, and revi
 
 A local Python CLI and read-only MCP server for explicitly selected SpecSelf Markdown. Zero runtime dependencies and no network transport.
 
-### [ToolIndex](https://github.com/CaskeyCoding/toolindex)
-
-A free, open directory of MCP servers, skills, CLIs, and developer tools where every listing links directly to its source. Supports low-token agent discovery across REST API, MCP, CLI, and web browse at [toolindex.org](https://toolindex.org).
-
 ## How I work
 
 - Write the spec and the acceptance checks before the code.

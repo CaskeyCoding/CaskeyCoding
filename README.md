@@ -16,7 +16,7 @@ A self-healing RAG system, a guardrails gateway, and an evaluation gate over one
 
 ### [Loop Harness](https://github.com/CaskeyCoding/loop-harness)
 
-A versioned backlog schema and loop protocol for dependency-ordered agent work. One item per iteration, verification before merge, and a human gate on anything irreversible, billable, or outward-facing. Ships with pure-stdlib verification scripts (`verdict_axioms.py`, `hypercheck.py`, `patch_commute.py`, `causal_bisect.py`).
+A versioned backlog schema and loop protocol for dependency-ordered agent work. One item per iteration, verification before merge, and a human gate on anything irreversible, billable, or outward-facing. Ships with pure-stdlib verification scripts (`verdict_axioms.py`, `hypercheck.py`, `patch_commute.py`, `causal_bisect.py`, `visual_axioms.py`, `temporal_axioms.py`, `ci_slice.py`, `cache_axioms.py`, and `pareto_evolve.py`).
 
 ### [Caskey Coding Public MCP](https://github.com/CaskeyCoding/caskeycoding-public-mcp)
 
@@ -29,6 +29,10 @@ A local-first, plain-Markdown template for principles, goals, projects, and revi
 ### [SpecSelf Local](https://github.com/CaskeyCoding/specself-local)
 
 A local Python CLI and read-only MCP server for explicitly selected SpecSelf Markdown. Zero runtime dependencies and no network transport.
+
+### [ToolIndex](https://github.com/CaskeyCoding/toolindex)
+
+A free, open directory of MCP servers, skills, CLIs, and developer tools where every listing links directly to its source. Supports low-token agent discovery across REST API, MCP, CLI, and web browse at [toolindex.org](https://toolindex.org).
 
 ## How I work
 

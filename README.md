@@ -18,9 +18,29 @@ A self-healing RAG system, a guardrails gateway, and an evaluation gate over one
 
 A versioned backlog schema and loop protocol for dependency-ordered agent work. One item per iteration, verification before merge, and a human gate on anything irreversible, billable, or outward-facing. Ships with pure-stdlib verification scripts (`verdict_axioms.py`, `hypercheck.py`, `patch_commute.py`, `causal_bisect.py`, `visual_axioms.py`, `temporal_axioms.py`, `ci_slice.py`, `cache_axioms.py`, and `pareto_evolve.py`).
 
+Quickstart (`v1.4.0`): `uvx --from git+https://github.com/CaskeyCoding/loop-harness@v1.4.0 loop-harness --help`
+
 ### [Caskey Coding Public MCP](https://github.com/CaskeyCoding/caskeycoding-public-mcp)
 
 A stateless 14-tool Streamable-HTTP MCP server on AWS Lambda serving published engineering posts, case studies, methodology guides, textbook math calculators, and bounded contact forwarding. Verified live at [`https://mcp.caskeycoding.com/mcp`](https://mcp.caskeycoding.com/mcp) with Ed25519 DNS TXT ownership proof (`v=MCPv1`), a ping fast path, and a 100/100 directory score. Documentation and client quickstarts live at [caskeycoding.com/mcp](https://caskeycoding.com/mcp).
+
+### [Second Mind MCP](https://github.com/CaskeyCoding/second-mind-mcp)
+
+Local-first cross-agent memory and a zero-dependency stdio MCP server. Indexes session transcripts with `SQLite FTS5` recall, applies 21-rule secret redaction before storage, and builds cache-stable recall digests for Claude Code and Codex.
+
+Quickstart (`v0.1.0`): `uvx --from git+https://github.com/CaskeyCoding/second-mind-mcp@v0.1.0 second-mind-mcp --help`
+
+### [prompt-cache-lint](https://github.com/CaskeyCoding/prompt-cache-lint)
+
+A zero-dependency CLI and `.pre-commit-hooks.yaml` hook that catches LLM prefix-cache busts before merge across four deterministic axioms (`CA-1..CA-4`: volatile timestamps, non-deterministic JSON key ordering, tool-schema drift, and tail-isolation violations; `28/28` built-in benchmark scenarios passed).
+
+Quickstart (`v0.1.0`): `uvx --from git+https://github.com/CaskeyCoding/prompt-cache-lint@v0.1.0 prompt-cache-lint --benchmark --strict`
+
+### [git-worktree-accel](https://github.com/CaskeyCoding/git-worktree-accel)
+
+A zero-dependency Windows NTFS Git worktree accelerator, parallel-agent orphan hygiene doctor, and reproducible worktree benchmark CLI. Tunes repo-local Git index and commit-graph settings without touching working-tree state and fails closed around dirty, locked, or unmerged worktrees.
+
+Quickstart (`v0.1.0`): `uvx --from git+https://github.com/CaskeyCoding/git-worktree-accel@v0.1.0 git-worktree-accel --help`
 
 ### [SpecSelf Starter](https://github.com/CaskeyCoding/specself-starter)
 
